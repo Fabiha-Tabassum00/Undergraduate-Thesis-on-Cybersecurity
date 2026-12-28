@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter and notebook temporary files
+*.nbconvert.ipynb
+.jupyter/
+
+# Data files — keep datasets out of Git
+data/
+datasets/
+Data/
+Dataset/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.arff
+*.pcap
+*.pcapng
+
+# Model weights, checkpoints, and generated artifacts
+checkpoints/
+models/
+artifacts/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.keras
+*.h5
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS files
+Desktop.ini
