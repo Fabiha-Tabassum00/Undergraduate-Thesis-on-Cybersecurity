@@ -85,7 +85,7 @@ Network-Intrusion-Detection/
 | [`CICIDS_2018_WGAN_GP_Intrusion_Detection_Pipeline.ipynb`](notebooks/CICIDS_2018_WGAN_GP_Intrusion_Detection_Pipeline.ipynb) | CSE-CIC-IDS2018 | Data exploration, benign purification, generative balancing, WGAN-GP training, feature extraction, and classifier evaluation. |
 | [`CIC_IIoT_2025_Pipeline.ipynb`](notebooks/CIC_IIoT_2025_Pipeline.ipynb) | CIC IIoT 2025 | Adaptation and evaluation of the pipeline on the IIoT benchmark. |
 
-## Reproducibility notes
+## Reproducibility Notes
 
 The notebooks may require changes to file paths, package versions, and runtime settings before they can be run in a new environment. Raw datasets and trained model checkpoints are not included in this repository.
 
